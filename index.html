@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>غاوي فون</title><script src="dexie.min.js"></script><style>*{box-sizing:border-box;font-family:sans-serif}body{margin:0;background:#0f172a;padding:10px}.h{background:linear-gradient(135deg,#7c3aed,#2563eb);color:#fff;border-radius:16px;padding:14px;text-align:center;position:relative}.c{background:#fff;border-radius:14px;padding:12px;margin-bottom:10px}input,select,button{padding:10px;border-radius:10px;border:1px solid #ddd;width:100%;margin:4px 0;font-size:16px}button{background:#111827;color:#fff;border:0;cursor:pointer}.g{background:#16a34a}.b{background:#2563eb}.o{background:#ea580c}.r{background:#dc2626}.p{background:#7c3aed}.f{display:flex;gap:6px}.f>*{flex:1}.gr{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pr{border:1px solid #eee;border-radius:12px;padding:8px;text-align:center;background:#f8fafc}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #eee;padding:6px;text-align:center}.bx{border:1px solid #eee;border-radius:12px;padding:10px;margin:6px 0;background:#f8fafc}.pi{width:90px!important;text-align:center;font-weight:800;background:#fef9c3}.qi{width:70px!important;text-align:center}.sg{background:#fff;border:1px solid #ddd;border-radius:10px;max-height:180px;overflow:auto}.sg div{padding:10px;border-bottom:1px solid #eee;cursor:pointer}.pb{border:2px solid #2563eb;border-radius:14px;padding:10px;background:#eff6ff}.pb.a{border-color:#16a34a;background:#dcfce7}.mb{position:absolute;right:12px;top:12px;width:44px!important;background:#fff!important;color:#111!important;font-size:22px;padding:6px!important}.sb{position:fixed;top:0;right:-290px;width:280px;height:100%;background:#fff;z-index:999;transition:.3s;padding:16px;overflow:auto}.sb.op{right:0}.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:998;display:none}.ov.sh{display:block}.si{padding:14px;border-radius:12px;background:#f1f5f9;margin:8px 0;cursor:pointer;font-weight:800;text-align:center}@media print{body *{visibility:hidden}#pa,#pa *{visibility:visible}#pa{position:absolute;inset:0;padding:20px}}</style></head><body>
-<div class="ov" id="ov" onclick="cs()"></div><div class="sb" id="sb"><h2 style="text-align:center">☰ القائمة</h2><div class="si" onclick="opPct()">📊 النسب والعمولة</div><div class="si" style="background:#e0f2fe" onclick="cs();st('numbers')">📱 تسجيل أرقام فودافون كاش</div><div class="si" onclick="cs();st('stock')">📦 المخزون</div><div class="si" onclick="cs();st('customers')">👥 العملاء</div><div class="si" onclick="cs();st('sale')">🧾 فواتير بيع</div><div class="si" onclick="cs();st('buy')">🛒 فواتير شراء</div><div class="si" onclick="cs();st('returns')">↩️ المرتجعات</div><div class="si" onclick="cs();st('accounts')">💰 حسابات</div><div class="si" onclick="cs();st('expenses')">💸 المصروفات</div><div class="si" onclick="cs();st('transfers')">💸 التحويلات</div><div class="si" onclick="cs();st('jard')">📦 الجرد العام</div><div class="si" onclick="cs();st('daily')">📊 الجرد اليومي</div><div class="si" onclick="cs();st('profit')">💹 حساب الأرباح</div><div class="si" style="background:#fee2e2" onclick="cs();st('danger')">🗑️ حذف كل البيانات</div><button class="r" onclick="cs()">✖️ قفل</button></div>
+<div class="ov" id="ov" onclick="cs()"></div><div class="sb" id="sb"><h2 style="text-align:center">☰ القائمة</h2><div class="si" onclick="opPct()">📊 النسب والعمولة</div><div class="si" style="background:#e0f2fe" onclick="cs();st('numbers')">📱 تسجيل أرقام فودافون كاش</div><div class="si" onclick="cs();st('stock')">📦 المخزون</div><div class="si" onclick="cs();st('customers')">👥 العملاء</div><div class="si" onclick="cs();st('sale')">🧾 فواتير بيع</div><div class="si" onclick="cs();st('buy')">🛒 فواتير شراء</div><div class="si" onclick="cs();st('returns')">↩️ المرتجعات</div><div class="si" onclick="cs();st('accounts')">💰 حسابات</div><div class="si" onclick="cs();st('expenses')">💸 المصروفات</div><div class="si" onclick="cs();st('transfers')">💸 التحويلات</div><div class="si" onclick="cs();st('jard')">📦 الجرد العام</div><div class="si" onclick="cs();st('daily')">📊 الجرد اليومي</div><div class="si" onclick="cs();st('profit')">💹 حساب الأرباح</div><div class="si" style="background:#dcfce7;color:#166534" onclick="cs();downloadBackup()">💾 تحميل نسخة احتياطية</div><div class="si" style="background:#dbeafe;color:#1e40af" onclick="cs();el('restoreFile').click()">📂 استعادة نسخة احتياطية</div><input type="file" id="restoreFile" accept=".json" style="display:none" onchange="restoreBackup(event)"><div class="si" style="background:#fee2e2" onclick="cs();st('danger')">🗑️ حذف كل البيانات</div><button class="r" onclick="cs()">✖️ قفل</button></div>
 <div class="h"><button class="mb" onclick="os()">☰</button><h1>📱 غاوي فون</h1><p>جملة وقطاعي</p><p>📞 <span id="headerNums">01028374785 - 01001232578</span></p><p id="todayAr" style="font-weight:800"></p></div>
 <div class="c"><div class="f"><button class="b" onclick="st('stock')">📦 المخزون</button><button onclick="st('customers')">👥 العملاء</button><button onclick="st('sale')">🧾 فواتير بيع</button></div><div class="f"><button onclick="st('buy')">🛒 فواتير شراء</button><button onclick="st('returns')">↩️ المرتجعات</button><button onclick="st('accounts')">💰 حسابات</button></div><div class="f"><button onclick="st('expenses')">💸 المصروفات</button><button onclick="st('transfers')">💸 التحويلات</button><button onclick="st('jard')">📦 الجرد العام</button></div><div class="f"><button onclick="st('daily')">📊 الجرد اليومي</button><button onclick="st('profit')">💹 حساب الأرباح</button><button class="r" onclick="st('danger')">🗑️ حذف كل البيانات</button></div><div id="alerts"></div></div>
 <div id="tab-stock" class="c"><h2>📦 المخزون</h2><input id="search" placeholder="🔍 بحث باسم الصنف أو الباركود" oninput="ra()"><div style="background:#dcfce7;padding:10px;border-radius:12px"><h4>➕ إضافة صنف</h4><input id="pName" placeholder="اسم الصنف"><input id="pModel" placeholder="الموديل"><input id="pBuy" type="number" placeholder="سعر الشراء" oninput="cpv()"><input id="pRetail" type="number" placeholder="سعر القطاعي - من غير نسبة"><div id="preview" style="text-align:center;font-weight:800"></div><input id="pQty" type="number" placeholder="الكمية"><input id="pMinQty" type="number" placeholder="أقل كمية للجملة"><input id="pBarcode" placeholder="الباركود"><input id="pMin" type="number" value="10" placeholder="تنبيه لما يقل عن كام؟"><button class="g" onclick="addP()">حفظ في المخزون</button><div id="editArea"></div></div><div id="products" class="gr"></div><table><thead><tr><th style="text-align:right">الصنف</th><th>الباركود</th><th>الكمية</th><th>سعر الشراء</th><th>قطاعي</th><th>إجمالي</th><th></th></tr></thead><tbody id="stockTable"></tbody></table><div style="font-size:19px;font-weight:900;text-align:center" id="stockTotal"></div><button class="p" onclick="printJ()">🖨️ طباعة الجرد العام</button></div>
@@ -154,5 +154,44 @@ function calcP(){var from=el('fromDate').value,to=el('toDate').value;if(!from||!
 function setPw(){var p=el('setPass').value;if(!p){alert('اكتب باسورد');return}writeKey('ghawy_delPass',p);alert('تم حفظ الباسورد ✅')}
 function delAll(){var s=localStorage.getItem('ghawy_delPass'),e=el('delPass').value;if(db){db.store.get('ghawy_delPass').then(function(row){if(row&&row.value)s=row.value;finishDelAll(s,e)}).catch(function(){finishDelAll(s,e)})}else{finishDelAll(s,e)}}
 function finishDelAll(s,e){if(!s){alert('حدد باسورد الأول');return}if(e!=s){alert('الباسورد غلط');return}if(!confirm('متأكد؟ هيمسح كل حاجة!'))return;localStorage.clear();if(db){db.store.clear().finally(function(){location.reload()})}else{location.reload()}}
+function downloadBackup(){
+  var backupData={ghawyW_products:P,ghawyW_invoices:I,ghawyW_buyInvoices:B,ghawyW_debts:D,ghawyW_returns:R,ghawyW_customers:C,ghawyW_payments:Pay,ghawyW_traders:T,ghawyW_dailyExpenses:DE,ghawyW_monthlyExpenses:ME,ghawyW_transfers:TR,ghawyW_myNums:myNums,ghawy_cashPct:cp,ghawy_creditPct:crp,ghawy_instaPct:instaP};
+  var pass=localStorage.getItem('ghawy_delPass');
+  if(pass)try{backupData.ghawy_delPass=JSON.parse(pass)}catch(e){backupData.ghawy_delPass=pass}
+  var blob=new Blob([JSON.stringify(backupData)],{type:'application/json'});
+  var url=URL.createObjectURL(blob);
+  var a=document.createElement('a');
+  a.href=url;
+  a.download='GhawyPhone_Backup_'+isoToday()+'.json';
+  a.click();
+  URL.revokeObjectURL(url);
+  alert('✅ تم تحميل النسخة الاحتياطية بنجاح!');
+}
+
+function restoreBackup(event){
+  var file=event.target.files[0];
+  if(!file)return;
+  if(!confirm('⚠️ استعادة النسخة ستستبدل البيانات الحالية. هل أنت متأكد؟')){event.target.value='';return;}
+  var reader=new FileReader();
+  reader.onload=function(e){
+    try{
+      var data=JSON.parse(e.target.result);
+      if(!data||typeof data!=='object'||!Array.isArray(data.ghawyW_products))throw new Error('Invalid');
+      var bulk=[];
+      for(var i=0;i<DB_KEYS.length;i++){
+        var k=DB_KEYS[i];
+        if(data[k]!==undefined&&data[k]!==null){
+          try{localStorage.setItem(k,JSON.stringify(data[k]))}catch(err){}
+          bulk.push({key:k,value:data[k]});
+        }
+      }
+      applyState(data);saveNums();ra();
+      if(db&&bulk.length>0){db.store.bulkPut(bulk).finally(function(){alert('✅ تم استعادة البيانات بنجاح!');});}
+      else{alert('✅ تم استعادة البيانات بنجاح!');}
+    }catch(err){alert('❌ ملف غير صحيح!');}
+    event.target.value='';
+  };
+  reader.readAsText(file);
+}
 initStorage();
 </script></body></html>
